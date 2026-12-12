@@ -4,6 +4,14 @@ A content-based movie recommender web application built with **Python**, **Machi
 
 ---
 
+## 🌐 Live Demo
+
+👉 **[Click here to open the Live App](https://movie-recommendation-system-547yluakpzkw6ur3qs7p7v.streamlit.app/)**
+
+**Direct Link:** https://movie-recommendation-system-547yluakpzkw6ur3qs7p7v.streamlit.app/
+
+---
+
 ## ✨ Features
 
 - **Content-Based Filtering:** Recommends movies based on genres, cast, crew (director), plot overview, and keywords.
@@ -38,4 +46,5 @@ Movie-recommendation-System/
 ├── compress.py                             # Script to compress similarity.pkl into .pkl.gz
 ├── requirements.txt                        # Required Python packages
 ├── start_website.bat                       # Windows batch script to launch the app locally
-└── .gitignore                              # Ignored local environments and large raw files
+├── .gitignore                              # Ignored local environments and large raw files
+└── README.md                               # Project documentation and live demo link
